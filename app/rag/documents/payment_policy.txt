@@ -1,0 +1,17 @@
+Payment Operations Policy
+
+Failed transactions must be analyzed before retry.
+
+Common failure reasons:
+
+Gateway Timeout:
+Retry maximum 3 times.
+
+Insufficient Funds:
+Do not retry automatically.
+
+Invalid Card:
+Block transaction and request new payment method.
+
+Fraud Suspected:
+Send transaction for manual review.

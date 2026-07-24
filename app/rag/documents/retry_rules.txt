@@ -1,0 +1,10 @@
+Retry Rules
+
+GW_TIMEOUT:
+Allowed retries: 3
+
+NETWORK_ERROR:
+Allowed retries: 2
+
+CARD_DECLINED:
+No automatic retry.
